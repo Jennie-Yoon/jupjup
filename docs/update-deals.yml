@@ -1,0 +1,56 @@
+# 이 파일은 .github/workflows/update-deals.yml 로 옮겨야 동작합니다.
+# 저장소 App 권한(workflows) 때문에 처음 올릴 때는 GitHub 웹에서
+# 'Add file → Create new file'로 .github/workflows/update-deals.yml 을 만들어
+# 이 파일 내용을 그대로 붙여넣으면 됩니다.
+
+name: deals
+
+# 하루 네 번 돈다. 정각을 피해 있고, 시작할 때 한 번 더 랜덤으로 늦춰서
+# 같은 시각에 규칙적으로 찍히지 않게 했다(최대 25분).
+on:
+  schedule:
+    - cron: "12 22 * * *"   # 07:12 KST
+    - cron: "43 3 * * *"    # 12:43 KST
+    - cron: "7 9 * * *"     # 18:07 KST
+    - cron: "26 13 * * *"   # 22:26 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-deals
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 의존성 설치
+        run: pip install -r requirements.txt
+
+      - name: 시작 시각 흔들기
+        run: sleep $((RANDOM % 1500))
+
+      - name: 특가 수집
+        run: python3 scripts/scrape_deals.py
+
+      - name: 바뀐 게 있으면 커밋
+        run: |
+          git config user.name "jupjup-bot"
+          git config user.email "jupjup-bot@users.noreply.github.com"
+          if git diff --quiet -- data/deals.json; then
+            echo "새로 바뀐 내용 없음"
+            exit 0
+          fi
+          git add data/deals.json
+          git commit -m "deals: $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M')"
+          git push

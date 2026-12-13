@@ -117,5 +117,6 @@ python3 -m http.server 8000   # http://localhost:8000
 ## 6. 배포
 
 - `main` 브랜치 루트가 그대로 Pages에 올라간다. 빌드 없음.
+- 자동 갱신 워크플로 원본은 `docs/update-deals.yml`에도 있다. `.github/workflows/`에 파일이 없으면 그 내용을 거기에 넣으면 된다(저장소 앱 권한 때문에 처음 한 번은 웹에서 만들어야 했다).
 - 수집 결과는 Actions가 커밋한다. 사람이 `data/deals.json`을 커밋하지 않는다.
 - Actions는 하루 4회, 시작 시 최대 25분 랜덤 지연. 시각을 정각으로 바꾸지 말 것.

@@ -121,6 +121,9 @@ python3 -m http.server 8000
 `.github/workflows/update-deals.yml`이 하루 네 번 돕니다. 시작할 때 최대 25분을 랜덤으로 기다린 뒤
 수집하고, `data/deals.json`이 바뀌었을 때만 커밋합니다. 저장소 → Actions 탭에서 `Run workflow`로 직접 돌릴 수도 있습니다.
 
+이 워크플로 파일은 저장소 앱 권한 때문에 처음에 웹에서 직접 만들어야 했습니다. 같은 내용이
+[docs/update-deals.yml](docs/update-deals.yml)에 있으니, 아직 `.github/workflows/`에 없다면 그 파일을 복사해 넣으면 됩니다.
+
 ## 배포
 
 GitHub Pages(브랜치 `main`, 루트)로 올라갑니다. 정적 파일이라 빌드 과정은 없습니다.
