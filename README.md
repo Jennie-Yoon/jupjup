@@ -6,6 +6,8 @@
 - 화면: https://jennie-yoon.github.io/jupjup/ (휴대폰에서 열고 홈 화면에 추가하면 앱처럼 뜹니다)
 - 데이터: [data/deals.json](data/deals.json)
 
+![줍줍 화면](docs/preview.png)
+
 ## 지금 되는 것
 
 - 세 곳에서 실제 상품을 긁어와 `data/deals.json`에 저장
