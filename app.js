@@ -97,10 +97,7 @@ function cardHtml(deal) {
       <div class="price-row">${pctHtml}${priceHtml}${wasHtml}</div>
       <div class="ship-row">${shipBadge(deal)}${
         meta.length ? `<span class="meta">${esc(meta.join(" · "))}</span>` : ""
-      }</div>
-      <div class="actions">
-        <a class="open" href="${esc(deal.url)}" target="_blank" rel="noopener noreferrer nofollow">상품 보기 ↗</a>
-      </div>
+      }<a class="open" href="${esc(deal.url)}" target="_blank" rel="noopener noreferrer nofollow">상품 보기 ↗</a></div>
     </div>
   </li>`;
 }
