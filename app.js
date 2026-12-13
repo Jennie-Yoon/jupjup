@@ -73,7 +73,7 @@ function cardHtml(deal) {
 
   const priceHtml = deal.price
     ? `<span class="price">${won(deal.price)}<small>원</small></span>`
-    : `<span class="price" style="font-size:14px;color:var(--text-3)">가격 확인</span>`;
+    : `<span class="price" style="font-size:13px;color:var(--text-3)">가격 확인</span>`;
 
   const wasHtml =
     deal.list_price && deal.price && deal.list_price > deal.price
@@ -94,7 +94,7 @@ function cardHtml(deal) {
         ${deal.badge ? `<span class="badge event">${esc(deal.badge)}</span>` : ""}
       </div>
       <p class="title">${esc(deal.title)}</p>
-      <div class="price-row">${priceHtml}${wasHtml}${pctHtml}</div>
+      <div class="price-row">${pctHtml}${priceHtml}${wasHtml}</div>
       <div class="ship-row">${shipBadge(deal)}${
         meta.length ? `<span class="meta">${esc(meta.join(" · "))}</span>` : ""
       }</div>
