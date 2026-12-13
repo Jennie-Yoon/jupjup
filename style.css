@@ -366,3 +366,14 @@ main {
   line-height: 1.7;
 }
 .foot .muted { color: var(--text-3); }
+
+@media (min-width: 900px) {
+  :root { --max: 960px; }
+  .deals {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 28px;
+  }
+  .card { grid-template-columns: 96px 1fr; }
+  .thumb, .thumb-fallback { width: 96px; height: 96px; }
+}
