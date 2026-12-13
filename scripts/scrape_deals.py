@@ -362,6 +362,13 @@ def fetch_clien(limit: int = 40) -> list[dict]:
             shipping, note = "none", "디지털 코드"
         if price is None:
             continue  # 가격이 안 적힌 정보 글은 목록에서 뺀다
+        # 제목 끝의 "7,650원 무료배송"은 가격 칸과 겹치므로 떼어 낸다.
+        tail = re.search(
+            r"\s*(?:\d{1,3}(?:,\d{3})+|\d+)\s*원\s*(?:[/,]?\s*(?:무료배송|무료|배송비[^)\]]*))?\s*$",
+            title,
+        )
+        if tail:
+            title = title[: tail.start()].strip(" -/·")
         url = href if href.startswith("http") else "https://www.clien.net" + href
         stamp = node.xpath(".//span[@class='timestamp']/text()")
         posted = None
