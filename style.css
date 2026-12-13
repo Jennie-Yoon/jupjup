@@ -284,6 +284,13 @@ main {
   text-decoration: line-through;
 }
 
+.unit {
+  margin: 3px 0 0;
+  font-size: 11px;
+  color: var(--text-3);
+  letter-spacing: -0.1px;
+}
+
 .ship-row {
   display: flex;
   align-items: center;

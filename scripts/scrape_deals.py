@@ -181,6 +181,166 @@ def classify_batch(items: list[dict]) -> None:
 
 
 # ---------------------------------------------------------------------------
+# 단위 단가
+# ---------------------------------------------------------------------------
+# 상품명에 적힌 용량·수량으로 100g·100ml 또는 1개당 가격을 계산한다.
+#
+# 숫자만 보고 단가를 만들면 모델명(3090), 화면 크기(24인치), 함량(500mg)까지 걸리므로
+# 단위가 붙은 숫자만 쓰고, 뜻이 갈리는 표기는 아예 건너뛴다. 단가가 없으면 카드에도 안 나간다.
+
+QTY_UNITS = (
+    "소프트젤", "타블렛", "캡슐", "개입", "봉지", "스틱", "박스", "세트",
+    "정", "봉", "개", "포", "입", "팩", "컵", "병", "캔", "매",
+)
+MASS_UNITS = {"kg": 1000, "g": 1}  # g으로 환산
+VOLUME_UNITS = {"l": 1000, "ml": 1}  # ml로 환산
+
+# mg·mcg·IU·인치·oz는 넣지 않는다. oz는 같은 상품에 g·ml가 함께 적혀 있어서 뺐다.
+QTY_RE = re.compile(
+    r"(?<![\d.])(\d{1,5}(?:\.\d+)?)\s*("
+    + "|".join(QTY_UNITS + tuple(MASS_UNITS) + tuple(VOLUME_UNITS) + ("p", "ea"))
+    + r")(?![A-Za-z])",
+    re.IGNORECASE,
+)
+
+# "(1개월분)", "(16인분)", "(3~4인분)" 처럼 기간·인분 표기는 수량이 아니다.
+DURATION_RE = re.compile(r"\(\s*[\d~\-]+\s*(?:개월|일분|일|시간|주|인분|회분)[^)]*\)")
+# "(3개이상 구매가능)"은 최소 구매 수량이지 상품 구성이 아니다.
+MIN_ORDER_RE = re.compile(
+    r"\(\s*\d+\s*(?:개|봉|팩|박스|정|세트)\s*이상[^)]*\)"
+    r"|\d+\s*(?:개|봉|팩|박스|정)\s*이상\s*구매가능"
+)
+# "(총20개)"처럼 전체 수량을 직접 적어 준 경우.
+EXPLICIT_TOTAL_RE = re.compile(
+    r"총\s*(\d{1,4})\s*(" + "|".join(QTY_UNITS + ("p", "ea")) + r")",
+    re.IGNORECASE,
+)
+# "30포/60포", "x1봉/3봉", "6개 / 2팩"처럼 고르는 상품은 하나로 정할 수 없다.
+SLASH_OPTION_RE = re.compile(
+    r"\d[\d,]*\s*(?:" + "|".join(QTY_UNITS) + r")\s*/\s*\d[\d,]*\s*(?:"
+    + "|".join(QTY_UNITS) + r")",
+    re.IGNORECASE,
+)
+# "50g ~ 500g" 같은 범위 표기.
+RANGE_RE = re.compile(r"\d[\d,]*\s*(?:g|kg|ml|l)\s*[~\-]\s*\d[\d,]*\s*(?:g|kg|ml|l)", re.IGNORECASE)
+# "100샷/300샷", "노란옥수수 2종 / 1카톤"처럼 같은 꼬리표가 /로 갈리는 표기.
+SAME_TAIL_OPTION_RE = re.compile(r"\d[\d,]*\s*([가-힣]{1,3}|[A-Za-z]{1,2})\s*/\s*\d[\d,]*\s*\1")
+
+# 단가를 붙일 때 쓰는 이름. 카드에는 이 이름 그대로 나간다.
+COUNT_LABEL = {
+    "소프트젤": "캡슐", "타블렛": "정", "캡슐": "캡슐", "정": "정",
+    "개입": "개", "입": "개", "개": "개", "매": "개", "스틱": "개", "p": "개", "ea": "개",
+    "봉지": "봉", "봉": "봉", "포": "포", "팩": "팩", "컵": "컵", "병": "병", "캔": "캔",
+    "박스": "박스", "세트": "세트",
+}
+
+
+def _drop_inner_breakdown(work: str) -> str:
+    """괄호 안에 용량과 수량이 같이 있으면 그 괄호는 한 개 구성의 설명이다.
+
+    예: "800g(400gx2팩)", "600G(200g*3개입)", "30p 1박스 (12g x 30ea)"
+    이런 괄호를 빼야 800g을 2팩으로 또 곱하거나, 30p와 30ea를 두 번 세지 않는다.
+    """
+    out = []
+    last = 0
+    for m in re.finditer(r"\([^)]*\)", work):
+        inner = m.group(0)
+        units = {q.group(2).lower() for q in QTY_RE.finditer(inner)}
+        has_mass = any(u in MASS_UNITS or u in VOLUME_UNITS for u in units)
+        has_count = any(u not in MASS_UNITS and u not in VOLUME_UNITS for u in units)
+        if has_mass and has_count:
+            out.append(work[last : m.start()])
+            last = m.end()
+    out.append(work[last:])
+    return "".join(out)
+
+
+def unit_price_of(title: str, price: int | None) -> dict | None:
+    """상품명과 판매가로 단위 단가를 계산한다. 확실하지 않으면 None."""
+    if not price or price <= 0:
+        return None
+
+    work = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", title)  # 1,030 -> 1030
+    # "60캡슐x2박스"처럼 수량 뒤에 곱셈 기호가 붙어 있으면 띄어 놓는다.
+    work = re.sub(r"(?<=[가-힣\d])\s*[x×*]\s*(?=\d)", " x ", work)
+    work = DURATION_RE.sub(" ", work)
+    work = MIN_ORDER_RE.sub(" ", work)
+    if SLASH_OPTION_RE.search(work) or RANGE_RE.search(work) or SAME_TAIL_OPTION_RE.search(work):
+        return None
+    # 서로 다른 상품을 +로 묶은 세트는 어느 상품의 단가인지 말할 수 없다.
+    raw_units = [m.group(2).lower() for m in QTY_RE.finditer(work)]
+    if "+" in work and sum(1 for u in raw_units if u in MASS_UNITS or u in VOLUME_UNITS) >= 2:
+        return None
+    work = _drop_inner_breakdown(work)
+
+    tokens = [(float(m.group(1)), m.group(2).lower()) for m in QTY_RE.finditer(work)]
+    counts = [(v, u) for v, u in tokens if u not in MASS_UNITS and u not in VOLUME_UNITS]
+    masses = [(v, u) for v, u in tokens if u in MASS_UNITS or u in VOLUME_UNITS]
+    explicit = EXPLICIT_TOTAL_RE.search(work)
+
+    # "1+1" 행사는 수량이 두 배라는 뜻만 알고 기준을 정할 수 없다. 총수량을 적어 준 경우만 믿는다.
+    if "1+1" in work and not explicit:
+        return None
+    # "3종 선물세트"처럼 몇 개가 들어 있는지 종류로만 적힌 구성도 건너뛴다.
+    if "선물세트" in work and re.search(r"\d+\s*종", work) and not counts:
+        return None
+
+    # 1) 수량이 여럿이면 한 개당 가격. ("30정", "500ml x 24개", "60정 x 4박스")
+    if explicit:
+        total_count, count_unit = int(explicit.group(1)), explicit.group(2).lower()
+    elif counts:
+        total_count, count_unit = 1, counts[0][1]
+        for value, _unit in counts:
+            total_count *= int(value)
+    else:
+        total_count, count_unit = 1, None
+
+    if count_unit and 2 <= total_count <= 1000:
+        label = COUNT_LABEL.get(count_unit, "개")
+        value = round(price / total_count)
+        if value >= 1:
+            return {
+                "unit_price": value,
+                "unit_basis": f"1{label}",
+                "unit_price_text": f"1{label}당 {value:,}원",
+            }
+
+    # 2) 수량 표기가 없으면 100g·100ml당 가격.
+    if not masses:
+        return None
+    kinds = {u in VOLUME_UNITS for _v, u in masses}
+    if len(kinds) > 1:
+        return None  # g과 ml가 섞인 세트는 한 단위로 못 묶는다
+
+    def grams(value: float, unit: str) -> float:
+        return value * (MASS_UNITS.get(unit) or VOLUME_UNITS.get(unit) or 0)
+
+    # "800g(400gx2팩)"처럼 괄호로 나뉜 구성은 큰 쪽을 전체 용량으로 본다.
+    amount = max(grams(v, u) for v, u in masses)
+    if amount <= 0:
+        return None
+    is_volume = masses[0][1] in VOLUME_UNITS
+    label = "100ml" if is_volume else "100g"
+    value = round(price / amount * 100)
+    if value < 1:
+        return None
+    return {
+        "unit_price": value,
+        "unit_basis": label,
+        "unit_price_text": f"{label}당 {value:,}원",
+    }
+
+
+def add_unit_prices(deals: list[dict]) -> None:
+    """목록 전체에 unit_price_text를 채운다. 계산이 안 되면 None으로 둔다."""
+    for item in deals:
+        info = unit_price_of(item.get("title") or "", item.get("price"))
+        item["unit_price"] = info["unit_price"] if info else None
+        item["unit_basis"] = info["unit_basis"] if info else None
+        item["unit_price_text"] = info["unit_price_text"] if info else None
+
+
+# ---------------------------------------------------------------------------
 # 공통 도구
 # ---------------------------------------------------------------------------
 def get(url: str, *, headers: dict | None = None, timeout: int = 25) -> requests.Response:
@@ -549,6 +709,7 @@ def summarize(deals: list[dict]) -> dict:
         "by_category": cats,
         "price_min": min(prices) if prices else None,
         "price_median": sorted(prices)[len(prices) // 2] if prices else None,
+        "unit_priced": sum(1 for d in deals if d.get("unit_price_text")),
     }
 
 
@@ -584,11 +745,17 @@ def main() -> int:
 
     out_path = Path(args.out)
     merged = merge(load_existing(out_path), fresh)
+    add_unit_prices(merged)
     stats = summarize(merged)
 
     if args.dry_run:
         for item in fresh[:5]:
-            log(json.dumps({k: item[k] for k in ("title", "price", "category", "shipping")}, ensure_ascii=False))
+            log(
+                json.dumps(
+                    {k: item[k] for k in ("title", "price", "category", "unit_price_text")},
+                    ensure_ascii=False,
+                )
+            )
         log(json.dumps(stats, ensure_ascii=False))
         log(f"합계 {len(fresh)}개 수집(저장 안 함)")
         return 0

@@ -88,6 +88,9 @@ function cardHtml(deal) {
   if (deal.expires_at) meta.push(`소비기한 ${deal.expires_at.slice(5).replace("-", ".")}`);
   if (deal.posted_at) meta.push(`${timeAgo(deal.posted_at)} 등록`);
 
+  // 수집기가 상품명에서 용량·수량을 읽어 낸 단가. 확실한 상품에만 있다.
+  const unitHtml = deal.unit_price_text ? `<p class="unit">${esc(deal.unit_price_text)}</p>` : "";
+
   return `<li class="card${hasImg ? "" : " noimg"}">
     ${thumb}
     <div class="card-body">
@@ -98,6 +101,7 @@ function cardHtml(deal) {
       </div>
       <p class="title">${esc(deal.title)}</p>
       <div class="price-row">${pctHtml}${priceHtml}${wasHtml}</div>
+      ${unitHtml}
       <div class="ship-row">${shipBadge(deal)}${
         meta.length ? `<span class="meta">${esc(meta.join(" · "))}</span>` : ""
       }<a class="open" href="${esc(deal.url)}" target="_blank" rel="noopener noreferrer nofollow">상품 보기 ↗</a></div>
@@ -117,6 +121,17 @@ function filtered() {
   });
   if (state.sort === "price") {
     rows = rows.slice().sort((a, b) => (a.price || 1e12) - (b.price || 1e12));
+  } else if (state.sort === "discount") {
+    // 할인율 높은순. 할인율이 없는 상품은 뒤로, 같으면 최근 등록, 그다음 낮은 가격.
+    rows = rows.slice().sort((a, b) => {
+      const ap = a.discount_pct || 0;
+      const bp = b.discount_pct || 0;
+      if (ap !== bp) return bp - ap;
+      const ak = a.posted_at || "";
+      const bk = b.posted_at || "";
+      if (ak !== bk) return ak < bk ? 1 : -1;
+      return (a.price || 1e12) - (b.price || 1e12);
+    });
   } else {
     // 올라온 시각이 있는 상품을 앞에, 시간 정보가 없는 상품은 뒤에 둔다.
     rows = rows.slice().sort((a, b) => {
@@ -149,7 +164,8 @@ function applyFromHash() {
     state.query = p.get("q");
     el.q.value = state.query;
   }
-  state.sort = p.get("o") === "price" ? "price" : "new";
+  const order = p.get("o");
+  state.sort = order === "price" || order === "discount" ? order : "new";
   el.sort.value = state.sort;
   state.freeOnly = p.get("f") === "1";
   state.cheapOnly = p.get("p") === "1";

@@ -1,27 +1,74 @@
 {
  "version": 1,
- "updated_at": "2026-12-13T19:02:24+09:00",
- "count": 118,
+ "updated_at": "2026-12-13T20:35:24+09:00",
+ "count": 120,
  "stats": {
   "by_source": {
+   "국내핫딜": 6,
    "직구": 25,
-   "국내핫딜": 4,
    "임박몰": 89
   },
   "by_category": {
+   "기타": 12,
    "건강·영양제": 39,
    "뷰티·위생": 9,
-   "기타": 10,
    "식재료": 41,
    "간식·음료": 16,
    "반려동물": 2,
    "생활·주방": 1
   },
   "price_min": 790,
-  "price_median": 13427
+  "price_median": 13427,
+  "unit_priced": 98
  },
  "failures": [],
  "deals": [
+  {
+   "id": "65c81e9ab6f4",
+   "title": "[지마켓] 블랙야크 공용 베이스 카라 긴팔티",
+   "price": 25860,
+   "list_price": null,
+   "discount_pct": null,
+   "shipping": "free",
+   "shipping_note": "",
+   "source": "국내핫딜",
+   "source_name": "클리앙 알뜰구매",
+   "url": "https://www.clien.net/service/board/jirum/19307355?od=T31&po=0&category=0&groupCd=",
+   "image": "https://edgio.clien.net/F01/2026/12/15883647/7bce70ee5d853.jpeg?scale=width:480",
+   "expires_at": null,
+   "posted_at": "2026-12-13T19:49:57+09:00",
+   "badge": null,
+   "category": "기타",
+   "category_score": 0.0,
+   "first_seen": "2026-12-13T20:35:24+09:00",
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
+  },
+  {
+   "id": "300fe3684e84",
+   "title": "[쿠팡] 케어브릭 문제성 전용 발톱깎이",
+   "price": 5500,
+   "list_price": null,
+   "discount_pct": null,
+   "shipping": "free",
+   "shipping_note": "",
+   "source": "국내핫딜",
+   "source_name": "클리앙 알뜰구매",
+   "url": "https://www.clien.net/service/board/jirum/19307333?od=T31&po=0&category=0&groupCd=",
+   "image": "https://edgio.clien.net/F01/2026/12/15883597/7bca3e859bb1b.jpeg?scale=width:480",
+   "expires_at": null,
+   "posted_at": "2026-12-13T19:04:52+09:00",
+   "badge": null,
+   "category": "기타",
+   "category_score": 1.3,
+   "first_seen": "2026-12-13T20:35:24+09:00",
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
+  },
   {
    "id": "9a5454663b08",
    "title": "California Gold Nutrition (캘리포니아골드뉴트리션), LactoBif® 30 프로바이오틱스, 베지 캡슐 60정",
@@ -40,7 +87,10 @@
    "category": "건강·영양제",
    "category_score": 7.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 409,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 409원"
   },
   {
    "id": "cf5c1299fb98",
@@ -60,7 +110,10 @@
    "category": "건강·영양제",
    "category_score": 4.95,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 317,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 317원"
   },
   {
    "id": "f69cf62dd4ef",
@@ -80,7 +133,10 @@
    "category": "건강·영양제",
    "category_score": 4.95,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 170,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 170원"
   },
   {
    "id": "d7257a418c69",
@@ -100,7 +156,10 @@
    "category": "건강·영양제",
    "category_score": 4.65,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 131,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 131원"
   },
   {
    "id": "041bd8c84dc9",
@@ -120,7 +179,10 @@
    "category": "건강·영양제",
    "category_score": 3.05,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 74700,
+   "unit_basis": "100ml",
+   "unit_price_text": "100ml당 74,700원"
   },
   {
    "id": "75e816394fd9",
@@ -140,7 +202,10 @@
    "category": "건강·영양제",
    "category_score": 4.95,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 149,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 149원"
   },
   {
    "id": "aa75d6e50832",
@@ -160,7 +225,10 @@
    "category": "건강·영양제",
    "category_score": 3.05,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 98,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 98원"
   },
   {
    "id": "5925ffccf87b",
@@ -180,7 +248,10 @@
    "category": "건강·영양제",
    "category_score": 4.95,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 914,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 914원"
   },
   {
    "id": "83ee29801172",
@@ -200,7 +271,10 @@
    "category": "건강·영양제",
    "category_score": 7.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 195,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 195원"
   },
   {
    "id": "d46bee03dc1c",
@@ -220,7 +294,10 @@
    "category": "건강·영양제",
    "category_score": 4.65,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 42,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 42원"
   },
   {
    "id": "c3d9941c9a44",
@@ -240,7 +317,10 @@
    "category": "건강·영양제",
    "category_score": 5.8,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 164,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 164원"
   },
   {
    "id": "2b6d0642bfec",
@@ -260,7 +340,10 @@
    "category": "건강·영양제",
    "category_score": 5.1,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 217,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 217원"
   },
   {
    "id": "ea5f5ad15755",
@@ -280,7 +363,10 @@
    "category": "뷰티·위생",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 2446,
+   "unit_basis": "100ml",
+   "unit_price_text": "100ml당 2,446원"
   },
   {
    "id": "5cb20543f8c1",
@@ -300,7 +386,10 @@
    "category": "건강·영양제",
    "category_score": 4.95,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 870,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 870원"
   },
   {
    "id": "a0e2387edcad",
@@ -320,7 +409,10 @@
    "category": "건강·영양제",
    "category_score": 4.95,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1185,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 1,185원"
   },
   {
    "id": "24ed4776261d",
@@ -340,7 +432,10 @@
    "category": "건강·영양제",
    "category_score": 4.95,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 562,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 562원"
   },
   {
    "id": "3c9449d5a940",
@@ -360,7 +455,10 @@
    "category": "건강·영양제",
    "category_score": 10.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 12207,
+   "unit_basis": "100ml",
+   "unit_price_text": "100ml당 12,207원"
   },
   {
    "id": "9eb46a44fe65",
@@ -380,7 +478,10 @@
    "category": "건강·영양제",
    "category_score": 6.1,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 144,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 144원"
   },
   {
    "id": "55924b293ce3",
@@ -400,7 +501,10 @@
    "category": "건강·영양제",
    "category_score": 10.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 75,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 75원"
   },
   {
    "id": "4b7594d8f021",
@@ -420,7 +524,10 @@
    "category": "건강·영양제",
    "category_score": 10.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 122,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 122원"
   },
   {
    "id": "4c9548cb0cec",
@@ -440,7 +547,10 @@
    "category": "뷰티·위생",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 6640,
+   "unit_basis": "100ml",
+   "unit_price_text": "100ml당 6,640원"
   },
   {
    "id": "3f43709681b5",
@@ -460,7 +570,10 @@
    "category": "건강·영양제",
    "category_score": 4.95,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 157,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 157원"
   },
   {
    "id": "17a498f64fee",
@@ -480,7 +593,10 @@
    "category": "뷰티·위생",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 952,
+   "unit_basis": "1팩",
+   "unit_price_text": "1팩당 952원"
   },
   {
    "id": "82c004fdb8ff",
@@ -500,7 +616,10 @@
    "category": "기타",
    "category_score": 0.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 2021,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 2,021원"
   },
   {
    "id": "ff6981087937",
@@ -520,7 +639,10 @@
    "category": "건강·영양제",
    "category_score": 3.05,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 53,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 53원"
   },
   {
    "id": "fd84b2c1517a",
@@ -540,7 +662,10 @@
    "category": "기타",
    "category_score": 0.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "499649e8fb28",
@@ -560,7 +685,10 @@
    "category": "식재료",
    "category_score": 2.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 153,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 153원"
   },
   {
    "id": "254a98c73aef",
@@ -580,7 +708,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 2665,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 2,665원"
   },
   {
    "id": "4b6a35ea9982",
@@ -600,7 +731,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 7900,
+   "unit_basis": "1팩",
+   "unit_price_text": "1팩당 7,900원"
   },
   {
    "id": "98d965e422b6",
@@ -620,7 +754,10 @@
    "category": "기타",
    "category_score": 0.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "a49b328c89bd",
@@ -640,7 +777,10 @@
    "category": "기타",
    "category_score": 0.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "1aef17dfa28c",
@@ -660,7 +800,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1020,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 1,020원"
   },
   {
    "id": "856a5a0103af",
@@ -680,7 +823,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T17:48:44+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1793,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 1,793원"
   },
   {
    "id": "2234c650496c",
@@ -700,7 +846,10 @@
    "category": "간식·음료",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1142,
+   "unit_basis": "1봉",
+   "unit_price_text": "1봉당 1,142원"
   },
   {
    "id": "d935d811e22d",
@@ -720,7 +869,10 @@
    "category": "반려동물",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1200,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 1,200원"
   },
   {
    "id": "e3203163e70d",
@@ -740,7 +892,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 2495,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 2,495원"
   },
   {
    "id": "003251a5e976",
@@ -760,7 +915,10 @@
    "category": "기타",
    "category_score": 0.0,
    "first_seen": "2026-12-13T19:02:24+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1625,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 1,625원"
   },
   {
    "id": "3b411dbff4ed",
@@ -780,7 +938,10 @@
    "category": "식재료",
    "category_score": 4.2,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "34854b716b8e",
@@ -800,7 +961,10 @@
    "category": "식재료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "9088a7161b8c",
@@ -820,7 +984,10 @@
    "category": "간식·음료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1125,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 1,125원"
   },
   {
    "id": "4f199a0111f2",
@@ -840,7 +1007,10 @@
    "category": "식재료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T17:48:44+09:00"
+   "last_seen": "2026-12-13T17:48:44+09:00",
+   "unit_price": 2725,
+   "unit_basis": "1팩",
+   "unit_price_text": "1팩당 2,725원"
   },
   {
    "id": "8713716a1373",
@@ -860,7 +1030,10 @@
    "category": "간식·음료",
    "category_score": 1.75,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 7250,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 7,250원"
   },
   {
    "id": "7c76b9753353",
@@ -880,7 +1053,10 @@
    "category": "식재료",
    "category_score": 2.75,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 650,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 650원"
   },
   {
    "id": "e74dde73a386",
@@ -900,7 +1076,10 @@
    "category": "간식·음료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 3077,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 3,077원"
   },
   {
    "id": "c5c0172a64a9",
@@ -920,7 +1099,10 @@
    "category": "식재료",
    "category_score": 2.75,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1249,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 1,249원"
   },
   {
    "id": "e6217aa7cfd9",
@@ -940,7 +1122,10 @@
    "category": "간식·음료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 333,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 333원"
   },
   {
    "id": "5151513ccc31",
@@ -960,7 +1145,10 @@
    "category": "식재료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 5380,
+   "unit_basis": "1팩",
+   "unit_price_text": "1팩당 5,380원"
   },
   {
    "id": "753c0c66e389",
@@ -980,7 +1168,10 @@
    "category": "식재료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1124,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 1,124원"
   },
   {
    "id": "0ebfb32da325",
@@ -1000,7 +1191,10 @@
    "category": "식재료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 398,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 398원"
   },
   {
    "id": "514dff9e79d9",
@@ -1020,7 +1214,10 @@
    "category": "간식·음료",
    "category_score": 2.9,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T17:48:44+09:00"
+   "last_seen": "2026-12-13T17:48:44+09:00",
+   "unit_price": 226,
+   "unit_basis": "100ml",
+   "unit_price_text": "100ml당 226원"
   },
   {
    "id": "5bc931ca7125",
@@ -1040,7 +1237,10 @@
    "category": "식재료",
    "category_score": 1.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1050,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 1,050원"
   },
   {
    "id": "bdc4e5cd2e9c",
@@ -1060,7 +1260,10 @@
    "category": "간식·음료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 3725,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 3,725원"
   },
   {
    "id": "4bd5fa4d0208",
@@ -1080,7 +1283,10 @@
    "category": "간식·음료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 3725,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 3,725원"
   },
   {
    "id": "c558e376e9c7",
@@ -1100,7 +1306,10 @@
    "category": "식재료",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 2390,
+   "unit_basis": "1포",
+   "unit_price_text": "1포당 2,390원"
   },
   {
    "id": "59c606f931f6",
@@ -1120,7 +1329,10 @@
    "category": "식재료",
    "category_score": 2.9,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "21d3b886cba6",
@@ -1140,7 +1352,10 @@
    "category": "간식·음료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 3330,
+   "unit_basis": "1봉",
+   "unit_price_text": "1봉당 3,330원"
   },
   {
    "id": "171f6bd8f9c1",
@@ -1160,7 +1375,10 @@
    "category": "건강·영양제",
    "category_score": 1.45,
    "first_seen": "2026-12-13T19:02:24+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T19:02:24+09:00",
+   "unit_price": 463,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 463원"
   },
   {
    "id": "8a8dc26f12c7",
@@ -1180,7 +1398,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 6000,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 6,000원"
   },
   {
    "id": "404e1d8c325a",
@@ -1200,7 +1421,10 @@
    "category": "건강·영양제",
    "category_score": 8.85,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "9a1a1d013dcc",
@@ -1220,7 +1444,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "8ef8acc070a6",
@@ -1240,7 +1467,10 @@
    "category": "건강·영양제",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 45417,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 45,417원"
   },
   {
    "id": "b5fc0c539961",
@@ -1260,7 +1490,10 @@
    "category": "뷰티·위생",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 4850,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 4,850원"
   },
   {
    "id": "aa66e88e8dda",
@@ -1280,7 +1513,10 @@
    "category": "식재료",
    "category_score": 2.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 945,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 945원"
   },
   {
    "id": "3bf739990283",
@@ -1300,7 +1536,10 @@
    "category": "건강·영양제",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "d3c54da61737",
@@ -1320,7 +1559,10 @@
    "category": "간식·음료",
    "category_score": 1.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 262,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 262원"
   },
   {
    "id": "c06131b0a64e",
@@ -1340,7 +1582,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "86af13f6df7e",
@@ -1360,7 +1605,10 @@
    "category": "간식·음료",
    "category_score": 2.75,
    "first_seen": "2026-12-13T19:02:24+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 5995,
+   "unit_basis": "1봉",
+   "unit_price_text": "1봉당 5,995원"
   },
   {
    "id": "ee144b735f97",
@@ -1380,7 +1628,10 @@
    "category": "식재료",
    "category_score": 1.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 13200,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 13,200원"
   },
   {
    "id": "a79a315335f7",
@@ -1400,7 +1651,10 @@
    "category": "간식·음료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T19:02:24+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 6450,
+   "unit_basis": "1봉",
+   "unit_price_text": "1봉당 6,450원"
   },
   {
    "id": "99019e9726cd",
@@ -1420,7 +1674,10 @@
    "category": "식재료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "93815cfd2078",
@@ -1440,7 +1697,10 @@
    "category": "식재료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 7475,
+   "unit_basis": "1팩",
+   "unit_price_text": "1팩당 7,475원"
   },
   {
    "id": "c16f6aba1d67",
@@ -1460,7 +1720,10 @@
    "category": "식재료",
    "category_score": 1.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1350,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 1,350원"
   },
   {
    "id": "344054b6aab3",
@@ -1480,7 +1743,10 @@
    "category": "식재료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1980,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 1,980원"
   },
   {
    "id": "35413cd8b539",
@@ -1500,7 +1766,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 19450,
+   "unit_basis": "1팩",
+   "unit_price_text": "1팩당 19,450원"
   },
   {
    "id": "6c8f44751297",
@@ -1520,7 +1789,10 @@
    "category": "식재료",
    "category_score": 4.2,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 9725,
+   "unit_basis": "1팩",
+   "unit_price_text": "1팩당 9,725원"
   },
   {
    "id": "670cf375c39b",
@@ -1540,7 +1812,10 @@
    "category": "건강·영양제",
    "category_score": 5.8,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "cc9a8949ba91",
@@ -1560,7 +1835,10 @@
    "category": "건강·영양제",
    "category_score": 1.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 672,
+   "unit_basis": "1포",
+   "unit_price_text": "1포당 672원"
   },
   {
    "id": "763e1f87298e",
@@ -1580,7 +1858,10 @@
    "category": "식재료",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1960,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 1,960원"
   },
   {
    "id": "50870a749b3a",
@@ -1600,7 +1881,10 @@
    "category": "식재료",
    "category_score": 3.5,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1136,
+   "unit_basis": "1포",
+   "unit_price_text": "1포당 1,136원"
   },
   {
    "id": "7a55edd32cf6",
@@ -1620,7 +1904,10 @@
    "category": "식재료",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T17:48:44+09:00"
+   "last_seen": "2026-12-13T17:48:44+09:00",
+   "unit_price": 262,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 262원"
   },
   {
    "id": "32b0d969a48f",
@@ -1640,7 +1927,10 @@
    "category": "건강·영양제",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 199,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 199원"
   },
   {
    "id": "2fe5e3489dff",
@@ -1660,7 +1950,10 @@
    "category": "건강·영양제",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 205,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 205원"
   },
   {
    "id": "d1ce6d4ef0f1",
@@ -1680,7 +1973,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1145,
+   "unit_basis": "1컵",
+   "unit_price_text": "1컵당 1,145원"
   },
   {
    "id": "b967fc38a91e",
@@ -1700,7 +1996,10 @@
    "category": "간식·음료",
    "category_score": 1.15,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 3900,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 3,900원"
   },
   {
    "id": "135ad1756809",
@@ -1720,7 +2019,10 @@
    "category": "간식·음료",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 365,
+   "unit_basis": "1포",
+   "unit_price_text": "1포당 365원"
   },
   {
    "id": "2311543d6364",
@@ -1740,7 +2042,10 @@
    "category": "뷰티·위생",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 2990,
+   "unit_basis": "1팩",
+   "unit_price_text": "1팩당 2,990원"
   },
   {
    "id": "0cdcebe2b0da",
@@ -1760,7 +2065,10 @@
    "category": "건강·영양제",
    "category_score": 4.35,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 663,
+   "unit_basis": "1캡슐",
+   "unit_price_text": "1캡슐당 663원"
   },
   {
    "id": "280c18ed840e",
@@ -1780,7 +2088,10 @@
    "category": "식재료",
    "category_score": 2.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 3933,
+   "unit_basis": "100ml",
+   "unit_price_text": "100ml당 3,933원"
   },
   {
    "id": "4f60b14b43a1",
@@ -1800,7 +2111,10 @@
    "category": "건강·영양제",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 497,
+   "unit_basis": "1포",
+   "unit_price_text": "1포당 497원"
   },
   {
    "id": "01d21592737b",
@@ -1820,7 +2134,10 @@
    "category": "건강·영양제",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 333,
+   "unit_basis": "1캡슐",
+   "unit_price_text": "1캡슐당 333원"
   },
   {
    "id": "c4d36021e110",
@@ -1840,7 +2157,10 @@
    "category": "식재료",
    "category_score": 1.15,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 997,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 997원"
   },
   {
    "id": "f9e28fb72044",
@@ -1860,7 +2180,10 @@
    "category": "간식·음료",
    "category_score": 2.9,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 708,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 708원"
   },
   {
    "id": "dfc13307a0db",
@@ -1880,7 +2203,10 @@
    "category": "식재료",
    "category_score": 1.15,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1063,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 1,063원"
   },
   {
    "id": "2c1266585c46",
@@ -1900,7 +2226,10 @@
    "category": "뷰티·위생",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 11300,
+   "unit_basis": "100ml",
+   "unit_price_text": "100ml당 11,300원"
   },
   {
    "id": "a38f362a6aaa",
@@ -1920,7 +2249,10 @@
    "category": "건강·영양제",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 13000,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 13,000원"
   },
   {
    "id": "f1c014aa3545",
@@ -1940,7 +2272,10 @@
    "category": "건강·영양제",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 11483,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 11,483원"
   },
   {
    "id": "822c2c0350a2",
@@ -1960,7 +2295,10 @@
    "category": "식재료",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 509,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 509원"
   },
   {
    "id": "c3d08391bf1d",
@@ -1980,7 +2318,10 @@
    "category": "기타",
    "category_score": 0.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "8d717e15f6a3",
@@ -2000,7 +2341,10 @@
    "category": "건강·영양제",
    "category_score": 2.75,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 947,
+   "unit_basis": "1포",
+   "unit_price_text": "1포당 947원"
   },
   {
    "id": "2aa967bc0527",
@@ -2020,7 +2364,10 @@
    "category": "뷰티·위생",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "6554e6f31ab4",
@@ -2040,7 +2387,10 @@
    "category": "기타",
    "category_score": 0.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "ada5710e29ae",
@@ -2060,7 +2410,10 @@
    "category": "뷰티·위생",
    "category_score": 2.75,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "de5746ededa6",
@@ -2080,7 +2433,10 @@
    "category": "간식·음료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1290,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 1,290원"
   },
   {
    "id": "82351df4ebcf",
@@ -2100,7 +2456,10 @@
    "category": "생활·주방",
    "category_score": 2.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 6250,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 6,250원"
   },
   {
    "id": "ce5a7bb7a830",
@@ -2120,7 +2479,10 @@
    "category": "기타",
    "category_score": 0.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 3667,
+   "unit_basis": "1봉",
+   "unit_price_text": "1봉당 3,667원"
   },
   {
    "id": "5c629e3eae58",
@@ -2140,7 +2502,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 4792,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 4,792원"
   },
   {
    "id": "1148f247fd5a",
@@ -2160,7 +2525,10 @@
    "category": "건강·영양제",
    "category_score": 1.75,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 142,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 142원"
   },
   {
    "id": "39d3f10c6447",
@@ -2180,7 +2548,10 @@
    "category": "건강·영양제",
    "category_score": 1.75,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 130,
+   "unit_basis": "1정",
+   "unit_price_text": "1정당 130원"
   },
   {
    "id": "e19ed70d9a31",
@@ -2200,7 +2571,10 @@
    "category": "건강·영양제",
    "category_score": 3.05,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "d50d38bc7d17",
@@ -2220,7 +2594,10 @@
    "category": "건강·영양제",
    "category_score": 1.6,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "422e9e9184f3",
@@ -2240,7 +2617,10 @@
    "category": "기타",
    "category_score": 0.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 2633,
+   "unit_basis": "100ml",
+   "unit_price_text": "100ml당 2,633원"
   },
   {
    "id": "600d70a88be1",
@@ -2260,7 +2640,10 @@
    "category": "반려동물",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 1200,
+   "unit_basis": "1개",
+   "unit_price_text": "1개당 1,200원"
   },
   {
    "id": "4f3d20a99362",
@@ -2280,7 +2663,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 2650,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 2,650원"
   },
   {
    "id": "6fa9f066c4dd",
@@ -2300,7 +2686,10 @@
    "category": "식재료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 8600,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 8,600원"
   },
   {
    "id": "395496f5c8b4",
@@ -2320,7 +2709,10 @@
    "category": "식재료",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 8600,
+   "unit_basis": "100g",
+   "unit_price_text": "100g당 8,600원"
   },
   {
    "id": "fd3b921d5ac8",
@@ -2340,7 +2732,10 @@
    "category": "뷰티·위생",
    "category_score": 1.3,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "dd577b1e7ee6",
@@ -2360,7 +2755,10 @@
    "category": "기타",
    "category_score": 0.0,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": null,
+   "unit_basis": null,
+   "unit_price_text": null
   },
   {
    "id": "272a43bae123",
@@ -2380,7 +2778,10 @@
    "category": "식재료",
    "category_score": 1.45,
    "first_seen": "2026-12-13T17:48:44+09:00",
-   "last_seen": "2026-12-13T19:02:24+09:00"
+   "last_seen": "2026-12-13T20:35:24+09:00",
+   "unit_price": 517,
+   "unit_basis": "1봉",
+   "unit_price_text": "1봉당 517원"
   }
  ]
 }
