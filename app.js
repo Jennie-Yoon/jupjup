@@ -68,10 +68,8 @@ function shipBadge(deal) {
 function cardHtml(deal) {
   const hasImg = Boolean(deal.image);
   const thumb = hasImg
-    ? `<img class="thumb" src="${esc(deal.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'thumb-fallback',textContent:'${esc(
-        deal.category
-      )}'}))">`
-    : `<div class="thumb-fallback">${esc(deal.category)}</div>`;
+    ? `<img class="thumb" src="${esc(deal.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'thumb-fallback'}))">`
+    : '<div class="thumb-fallback"></div>';
 
   const priceHtml = deal.price
     ? `<span class="price">${won(deal.price)}<small>원</small></span>`
@@ -85,7 +83,7 @@ function cardHtml(deal) {
 
   const meta = [];
   if (deal.expires_at) meta.push(`소비기한 ${deal.expires_at.slice(5).replace("-", ".")}`);
-  if (deal.posted_at) meta.push(timeAgo(deal.posted_at));
+  if (deal.posted_at) meta.push(`${timeAgo(deal.posted_at)} 등록`);
 
   return `<li class="card${hasImg ? "" : " noimg"}">
     ${thumb}
@@ -119,6 +117,16 @@ function filtered() {
   });
   if (state.sort === "price") {
     rows = rows.slice().sort((a, b) => (a.price || 1e12) - (b.price || 1e12));
+  } else {
+    // 올라온 시각이 있는 상품을 앞에, 시간 정보가 없는 상품은 뒤에 둔다.
+    rows = rows.slice().sort((a, b) => {
+      const ak = a.posted_at || "";
+      const bk = b.posted_at || "";
+      if (ak && bk) return ak < bk ? 1 : ak > bk ? -1 : 0;
+      if (ak) return -1;
+      if (bk) return 1;
+      return 0;
+    });
   }
   return rows;
 }
