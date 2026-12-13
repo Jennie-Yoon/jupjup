@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>줍줍 - 임박·땡처리·가성비 딜</title>
+<meta name="description" content="임박몰, 핫딜 게시판, 해외직구에서 올라온 특가를 한곳에 모아 카테고리별로 보여줍니다.">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <h1>줍줍</h1>
+      <p>임박·땡처리·가성비 딜 모아보기</p>
+    </div>
+    <p class="updated" id="updated"></p>
+  </div>
+</header>
+
+<div class="filters">
+  <div class="search-row">
+    <label class="search">
+      <span class="sr-only">상품 검색</span>
+      <input id="q" type="search" inputmode="search" placeholder="상품명으로 찾기" autocomplete="off">
+    </label>
+    <select id="sort" aria-label="정렬">
+      <option value="new">최신순</option>
+      <option value="price">낮은가격순</option>
+    </select>
+  </div>
+
+  <div class="chips" id="quick">
+    <button class="chip" data-quick="free" aria-pressed="false">무료배송만</button>
+    <button class="chip" data-quick="cheap" aria-pressed="false">1만원 이하</button>
+  </div>
+
+  <nav class="tabs" id="categories" aria-label="카테고리"></nav>
+
+  <div class="sources" id="sources" aria-label="출처"></div>
+</div>
+
+<main>
+  <div class="list-head">
+    <p id="count"></p>
+  </div>
+  <ul class="deals" id="deals"></ul>
+  <p class="empty" id="empty" hidden>조건에 맞는 상품이 없어요.<br>필터를 풀거나 검색어를 바꿔보세요.</p>
+  <button class="more" id="more" hidden>더 보기</button>
+</main>
+
+<footer class="foot">
+  <p>가격과 배송비는 각 사이트에 올라온 내용을 그대로 옮겼어요. 실제 결제 화면과 다를 수 있으니 주문 전에 한 번 더 확인해 주세요.</p>
+  <p class="muted" id="sources-note"></p>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
