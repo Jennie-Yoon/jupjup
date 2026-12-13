@@ -56,6 +56,8 @@ function shipBadge(deal) {
       return '<span class="ship free">무료배송</span>';
     case "paid":
       return '<span class="ship paid">배송비 별도</span>';
+    case "none":
+      return '<span class="ship digital">디지털 코드</span>';
     case "conditional":
       return `<span class="ship conditional">조건부 무료</span>${
         deal.shipping_note ? `<span class="ship-note">${esc(deal.shipping_note)}</span>` : ""

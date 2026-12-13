@@ -358,6 +358,8 @@ def fetch_clien(limit: int = 40) -> list[dict]:
         if not title or not href:
             continue
         price, shipping, note = _clien_price_shipping(title)
+        if any(k in title for k in ("[스팀]", "[닌텐도", "e숍", "[에픽", "플레이스토어", "구글플레이")):
+            shipping, note = "none", "디지털 코드"
         if price is None:
             continue  # 가격이 안 적힌 정보 글은 목록에서 뺀다
         url = href if href.startswith("http") else "https://www.clien.net" + href

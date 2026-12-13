@@ -15,6 +15,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 
 html, body {
   margin: 0;
@@ -301,6 +302,7 @@ main {
 .ship.paid { background: #fdf0ed; color: #c03e26; }
 .ship.conditional { background: var(--blue-soft); color: var(--blue); }
 .ship.unknown { background: var(--bg-soft); color: var(--text-3); }
+.ship.digital { background: #f2eefb; color: #5d4bb5; }
 .ship-note, .meta {
   font-size: 11px;
   color: var(--text-3);
